@@ -1,5 +1,5 @@
 {
-  "name": "@bardy-michael/portfolio",
+  "name": "@kamal/portfolio",
   "version": "2.0.0",
   "scripts": {
     "dev": "next dev --turbo",
