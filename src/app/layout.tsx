@@ -164,7 +164,7 @@ export default async function RootLayout({ children }: RootLayoutProps) {
             </Flex>
             <Footer />
           </Column>
-          <CookieConsent />
+          {/* <CookieConsent /> */}
         </ToastProvider>
       </ThemeProvider>
     </Flex>
