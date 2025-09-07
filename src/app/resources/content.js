@@ -271,7 +271,7 @@ skills: [
   },
 };
 
-// const blog = {
+// cont = {
 //   path: "/blog",
 //   label: "Blog",
 //   title: `Blog – ${person.name}`,
@@ -436,4 +436,4 @@ skills: [
 //   ],
 // };
 
-export { person, social, newsletter, rendezVous, home, about, blog, work, estimation, gallery, webmasterAlbi };
+export { person, social, newsletter, rendezVous, home, about};
